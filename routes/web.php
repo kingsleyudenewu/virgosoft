@@ -14,4 +14,12 @@ Route::get('dashboard', function () {
     return Inertia::render('Dashboard');
 })->middleware(['auth', 'verified'])->name('dashboard');
 
+Route::get('trading', function () {
+    return Inertia::render('Trading');
+})->middleware(['auth', 'verified'])->name('trading');
+
+Route::get('orders', function () {
+    return Inertia::render('Orders');
+})->middleware(['auth', 'verified'])->name('orders');
+
 require __DIR__.'/settings.php';
